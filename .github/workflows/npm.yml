@@ -16,8 +16,9 @@ jobs:
   validate:
     strategy:
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
-    runs-on: ${{ matrix.os }}
+        os: [Linux, macOS, Windows]
+    if: github.event.pull_request == null || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: [self-hosted, pinedatec, "${{ matrix.os }}"]
     defaults:
       run:
         working-directory: npm/sphere-integration-hub
