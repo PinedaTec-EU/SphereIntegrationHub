@@ -28,4 +28,6 @@ Load only the adapter relevant to the current task; do not read every skill by d
   - Canonical source: [SKILL.md](../../ai-skills-shared/.shared-skills/skills/dotnet/SKILL.md)
 - [web-color-tokens](web-color-tokens/SKILL.md) — workflow; when-detected. Use whenever a repository creates or modifies a web portal, website, dashboard, or browser UI so authored colors stay in semantic theme tokens.
   - Canonical source: [SKILL.md](../../ai-skills-shared/.shared-skills/skills/web-color-tokens/SKILL.md)
+- [portal-tailscale](portal-tailscale/SKILL.md) — workflow; task-only. Select for repositories with a browser portal, web preview, static gallery or demo served for remote review.
+  - Canonical source: [SKILL.md](../../ai-skills-shared/.shared-skills/skills/portal-tailscale/SKILL.md)
 <!-- ai-skills-bootstrap:end -->
